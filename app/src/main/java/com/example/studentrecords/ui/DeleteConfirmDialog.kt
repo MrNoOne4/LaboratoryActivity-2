@@ -6,20 +6,22 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
+import androidx.compose.ui.tooling.preview.Preview
+import com.example.studentrecords.ui.theme.StudentRecordsTheme
 
 @Composable
 fun DeleteConfirmDialog(
     studentName: String,
     onConfirm: () -> Unit,
-    onDismiss: () -> Unit
+    onDismiss: () -> Unit,
 ) {
     AlertDialog(
         onDismissRequest = onDismiss,
         title = {
-            Text(text = "Delete Student Record")
+            Text(text = "Delete student?")
         },
         text = {
-            Text(text = "Are you sure you want to delete \"$studentName\"? This action cannot be undone.")
+            Text(text = "Delete $studentName? This cannot be undone.")
         },
         confirmButton = {
             TextButton(
@@ -37,4 +39,16 @@ fun DeleteConfirmDialog(
             }
         }
     )
+}
+
+@Preview(showBackground = true)
+@Composable
+fun DeleteConfirmDialogPreview() {
+    StudentRecordsTheme {
+        DeleteConfirmDialog(
+            studentName = "Juan Dela Cruz",
+            onConfirm = {},
+            onDismiss = {},
+        )
+    }
 }
