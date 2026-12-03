@@ -16,7 +16,7 @@ An Android CRUD mobile application built with Kotlin, Jetpack Compose, and Room 
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/your-org/student-records-android.git
+   git clone https://github.com/MrNoOne4/LaboratoryActivity-2.git
    ```
 2. Open the project in Android Studio.
 3. Wait for Gradle sync to complete.
